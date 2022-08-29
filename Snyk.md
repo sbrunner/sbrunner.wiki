@@ -55,7 +55,7 @@ He doesn't create a stored list of files :-).
 ## In Live
 https://app.snyk.io/org/camptocamp/projects
 
-## Other about docker security
+## Other about Docker security
 
 * Add `RUN apt-get dist-upgrade`.
 * Remove the images installed by GitHub to be sure that we use the latest version of the (debian/ubuntu) images.
