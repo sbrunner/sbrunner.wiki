@@ -24,13 +24,13 @@
 ## The command line
 
 Some more functionalities are available with the cli with plugins.
-Like Poetry: https://snyk.io/blog/python-poetry-package-manager/
+Like Poetry: https://snyk.io/blog/python-poetry-package-manager/.
 
-He doesn't create a stored list of files.
+He doesn't create a stored list of files :-).
 
 ## What's I plane to do on the GeoMapFish linked projects (including docker images like MapServer)
 
-* Wait to have a Business plan
+* Wait to have a Business plan.
 * Replace the Homemade audit script to detect the vulnerabilities on the dependency by `snyk monitor --all-projects --target-reference=<branch>` to run a check on the repository and send it to Snyk to have a dashboard.
 * Run `snyk code` to test the code of the project.
 * Automatically create pull request using `snyk fix`.
