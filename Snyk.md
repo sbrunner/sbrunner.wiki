@@ -35,7 +35,7 @@
 
 ## The command line
 
-Some more functionalities are available with the cli with plugins.
+Some more functionalities are available only with the cli.
 Like Poetry: https://snyk.io/blog/python-poetry-package-manager/.
 
 He doesn't create a stored list of files :-).
@@ -50,7 +50,6 @@ He doesn't create a stored list of files :-).
   image creation to be sure to check all the used packages.
 * Run `snyk container` on images before publishing them (if useful, should be investigated).
 * Fix the reported issues :-).
-* See what we can do with the report.
 
 ## In Live
 https://app.snyk.io/org/camptocamp/projects
