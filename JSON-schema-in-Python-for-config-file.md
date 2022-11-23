@@ -13,3 +13,63 @@ In Visual Studio Code we can add in the file header:
 To get inline documentation:
 
 ![image](https://user-images.githubusercontent.com/353872/203600273-18336b69-f943-4152-8a61-c38901377c9b.png)
+
+# Get the types (with validation)
+
+With the project https://github.com/camptocamp/jsonschema-gentypes/ we can generate python types that we can use in the Python code:
+
+schema:
+```json
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "https://raw.githubusercontent.com/camptocamp/tilecloud-chain/master/tilecloud_chain/schema.json",
+  "type": "object",
+  "title": "configuration",
+  "description": "C2C CI utils configuration file",
+  "additionalProperties": false,
+  "properties": {
+    "checks": {
+      "title": "Checks",
+      "description": "The checkers configurations",
+      "type": "object",
+      "default": {
+        "black": {
+          "arguments": ["--check"]
+        }
+      },
+      "properties": {
+        "black": {
+          "title": "Arguments",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+```python
+import jsonschema_gentypes.validate
+import json
+import yaml
+from app import schema
+
+with open("config.yaml") as config_file:
+    raw_data: Dict[str, Any] = cast(Dict[str, Any], yaml.load(config_file))
+schema_data = pkgutil.get_data("app", "schema.json")
+errors, data_ = jsonschema_gentypes.validate.validate(
+    "config.yaml", cast(Dict[str, Any], json.loads(schema_data)
+)
+
+if errors:
+    print("\n".join(errors))
+    exit(1)
+
+data: schema.ApplicationsConfiguration = cast(schema.ApplicationsConfiguration, data)
+
+checks: schema.Checks = data.get("checks", schema.CHECKS_DEFAULT)
+```
+
