@@ -81,15 +81,20 @@ With https://github.com/sbrunner/jsonschema2md2, fork of https://pypi.org/projec
 
 =>
 
-# configuration
+### configuration
 
 _Application configuration file_
 
-## Properties
+#### Properties
 
 - **`checks`** _(object)_: The checkers configurations. Default: `{"black": {"arguments": ["--check"]}}`.
   - **`black`** _(array)_
     - **Items** _(string)_
 
+## Conclusion
 
-
+We have full needs covered:
+- Validation
+- Typing
+- Be able to use the default values
+- IDE integration (Visual Studio Code)
