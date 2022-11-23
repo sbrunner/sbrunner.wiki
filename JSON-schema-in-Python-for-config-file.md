@@ -2,7 +2,7 @@ Presentation of what's used in TileCloud-chain and C2cciutils for the config fil
 
 A JSON schema is what does his name say, it's the description of the schema of a JSON (or in our case a YAML) file.
 
-# Visual Studio Code inline documentation
+## Visual Studio Code inline documentation
 
 In Visual Studio Code we can add in the file header:
 
@@ -14,7 +14,7 @@ To get inline documentation:
 
 ![image](https://user-images.githubusercontent.com/353872/203600273-18336b69-f943-4152-8a61-c38901377c9b.png)
 
-# Get the types (with validation)
+## Get the types (with validation)
 
 With the project https://github.com/camptocamp/jsonschema-gentypes/ we can generate python types that we can use in the Python code:
 
@@ -25,7 +25,7 @@ schema:
   "$id": "https://raw.githubusercontent.com/camptocamp/tilecloud-chain/master/tilecloud_chain/schema.json",
   "type": "object",
   "title": "configuration",
-  "description": "C2C CI utils configuration file",
+  "description": "Application configuration file",
   "additionalProperties": false,
   "properties": {
     "checks": {
@@ -72,4 +72,24 @@ data: schema.ApplicationsConfiguration = cast(schema.ApplicationsConfiguration, 
 
 checks: schema.Checks = data.get("checks", schema.CHECKS_DEFAULT)
 ```
+
+Use internally: https://pypi.org/project/jsonschema/
+
+## Get the documentation
+
+With https://github.com/sbrunner/jsonschema2md2, fork of https://pypi.org/project/jsonschema2md/ we can generate documentation in markdown:
+
+=>
+
+# configuration
+
+_Application configuration file_
+
+## Properties
+
+- **`checks`** _(object)_: The checkers configurations. Default: `{"black": {"arguments": ["--check"]}}`.
+  - **`black`** _(array)_
+    - **Items** _(string)_
+
+
 
