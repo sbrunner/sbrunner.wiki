@@ -1,4 +1,4 @@
-Presentation of what's used in TileCloud-chain and C2cciutils for the config files.
+Used in TileCloud-chain and C2cciutils for the config files.
 
 A JSON schema is what does his name say, it's the description of the schema of a JSON (or in our case a YAML) file.
 
