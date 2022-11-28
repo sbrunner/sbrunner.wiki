@@ -54,9 +54,10 @@ schema:
 ```python
 import jsonschema_gentypes.validate
 import json
-import yaml
+import ruamel.yaml
 from app import schema
 
+yaml = ruamel.yaml.YAML()
 with open("config.yaml") as config_file:
     raw_data: Dict[str, Any] = cast(Dict[str, Any], yaml.load(config_file))
 schema_data = pkgutil.get_data("app", "schema.json")
@@ -75,13 +76,18 @@ checks: schema.Checks = data.get("checks", schema.CHECKS_DEFAULT)
 
 Use internally: https://pypi.org/project/jsonschema/
 
+The `jsonschema_gentypes.validation` do a validation with the `jsonschema` package ad add:
+- Automatically select the validator (draft-07, ...)
+- Better error formatting if we use `ruamel` to open the file.
+- Inject the default (usually not recommended)
+
 ## Get the documentation
 
-With https://github.com/sbrunner/jsonschema2md2, fork of https://pypi.org/project/jsonschema2md/ we can generate documentation in markdown:
+With https://github.com/sbrunner/jsonschema2md2, fork of https://pypi.org/project/jsonschema2md/ we can generate documentation in Markdown:
 
 =>
 
-### configuration
+### Configuration
 
 _Application configuration file_
 
