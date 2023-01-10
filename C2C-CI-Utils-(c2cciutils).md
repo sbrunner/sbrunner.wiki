@@ -2,6 +2,13 @@
 
 Collection of tools to be used in a CI, especially on GitHub
 
+Tested in the following environment:
+* Renovate to manage the dependency updates
+* Poetry with some plugins to create the Python package
+* Be able to publish Python package and Docker images
+* GitHub
+* Gopass (gs/ci) 
+
 ## All tools - long list
 
 * c2cciutils
