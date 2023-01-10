@@ -2,7 +2,7 @@
 
 Collection of tools to be used in a CI, especially on GitHub
 
-# All tools - long list
+## All tools - long list
 
 * c2cciutils
 * c2cciutils-checks
@@ -21,7 +21,7 @@ Collection of tools to be used in a CI, especially on GitHub
 * c2cciutils-download-applications
 * c2cciutils-docker-versions-gen
 
-# Main one
+## Main one
 
 * `c2cciutils-checks` Run the checks on the project, probably will be replaced by [pre-commit](https://pre-commit.com/)
 * `c2cciutils-pull-request-checks` Used to check a pull request title and commit title, and add a link to Jira on issue found on the branch name
@@ -30,26 +30,16 @@ Collection of tools to be used in a CI, especially on GitHub
 * `c2cciutils-clean` Clean the Docker images related to a branch on Docker hub
 * `c2cciutils-docker-logs` Nice (in GitHub) Docker logs
 
-# c2cciutils-checks
+## c2cciutils-checks
 ![image](https://user-images.githubusercontent.com/353872/211514292-cb1aa1a3-72eb-4a35-8f5b-221fb1f89967.png)
 
-# c2cciutils-docker-logs
+## c2cciutils-docker-logs
 ![image](https://user-images.githubusercontent.com/353872/211514564-28cf7473-767a-48b0-a671-e50fe0f53fa4.png)
 
-# [Example project](https://github.com/camptocamp/c2cciutils/tree/master/example-project)
 
-Make to works well with Poetry and Renovate.
+## c2cciutils-publish
 
-With all the predefined workflows:
-- [audit.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/audit.yaml)
-- [auto-review.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/auto-review.yaml)
-- [clean.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/clean.yaml)
-- [main.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/main.yaml)
-- [pr-checks.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/pr-checks.yaml)
-
-# c2cciutils-publish
-
-# Python packages
+### Python packages
 * With defaults configuration it will be published on a tag
 
 We have the environment variables `VERSION`, `VERSION_TYPE`, `IS_MASTER` to be able to calculate the version [with](https://github.com/camptocamp/c2cciutils/blob/master/example-project/pyproject.toml#L59-L71) 
@@ -66,7 +56,7 @@ format-jinja = """
 ``` 
 Use the [poetry-dynamic-versioning](https://pypi.org/project/poetry-dynamic-versioning/) Poetry plugin
 
-# Docker images
+### Docker images
 C2cciutils expect that the image is built to the `latest` tag, and will retag with the desired one.
 
 With defaults configuration, it will be published image on:
@@ -75,6 +65,13 @@ With defaults configuration, it will be published image on:
 * Tags (1.0.0, 1.0.1, ...)
 * Rebuild of the base branch
 
+## [Example project](https://github.com/camptocamp/c2cciutils/tree/master/example-project)
 
+Make to works well with Poetry and Renovate.
 
-
+With all the predefined workflows:
+- [audit.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/audit.yaml)
+- [auto-review.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/auto-review.yaml)
+- [clean.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/clean.yaml)
+- [main.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/main.yaml)
+- [pr-checks.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/pr-checks.yaml)
