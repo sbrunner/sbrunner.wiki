@@ -7,7 +7,7 @@ Tested in the following environment:
 * Poetry with some plugins to create the Python package
 * Be able to publish Python package and Docker images
 * GitHub
-* Gopass (gs/ci) 
+* Gopass (gs/ci, not required)
 
 ## All tools - long list
 
