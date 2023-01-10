@@ -23,12 +23,12 @@ Collection of tools to be used in a CI, especially on GitHub
 
 # Main one
 
-* c2cciutils-checks # Run the checks on the project, probably will be replaced by [pre-commit](https://pre-commit.com/)
-* c2cciutils-pull-request-checks # Used to check a pull request title and commit title, and add a link to Jira on issue found on the branch name
-* c2cciutils-audit # Do a dependency audit with Snyk
-* c2cciutils-publish # Publish the project
-* c2cciutils-clean # Clean the Docker images related to a branch on Docker hub
-* c2cciutils-docker-logs # Nice (in GitHub) Docker logs
+* `c2cciutils-checks` Run the checks on the project, probably will be replaced by [pre-commit](https://pre-commit.com/)
+* `c2cciutils-pull-request-checks` Used to check a pull request title and commit title, and add a link to Jira on issue found on the branch name
+* `c2cciutils-audit` Do a dependency audit with Snyk
+* `c2cciutils-publish` Publish the project
+* `c2cciutils-clean` Clean the Docker images related to a branch on Docker hub
+* `c2cciutils-docker-logs` Nice (in GitHub) Docker logs
 
 # c2cciutils-checks
 ![image](https://user-images.githubusercontent.com/353872/211514292-cb1aa1a3-72eb-4a35-8f5b-221fb1f89967.png)
