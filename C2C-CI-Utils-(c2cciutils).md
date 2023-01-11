@@ -82,3 +82,8 @@ With all the predefined workflows:
 - [clean.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/clean.yaml)
 - [main.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/main.yaml)
 - [pr-checks.yaml](https://github.com/camptocamp/c2cciutils/blob/master/example-project/.github/workflows/pr-checks.yaml)
+
+### Python packages
+* With defaults configuration it will be published on a tag
+
+C2cciutils will edit the `Chart.yaml` to put the desired version and publish it using [Chart Releaser](https://github.com/helm/chart-releaser).
