@@ -10,7 +10,7 @@
   `time git commit --message="My message"`
   =>  long effectively :-(
 * But on second run on one file
-* pre-commit.ci:
+* https://pre-commit.ci:
   
 * Ignore on pre-commit.ci
   ```yaml
