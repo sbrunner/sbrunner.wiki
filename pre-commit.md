@@ -55,6 +55,7 @@
 Advantage:
 * Simple to put in place
 * Fail fast
+* Support hooks written in Python, JavaScript and many other languages (but not Java)
 
 Disadvantage:
 * Careful on pre-commit fail
