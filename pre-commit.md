@@ -8,8 +8,24 @@
   ```
 * Time on first run
   `time git commit --message="My message"`
-  =>  long effectively :-(
-* But on second run on one file
+  => 
+  ```
+  real    6m27.490s
+  user    8m17.897s
+  sys     0m27.873s
+  ```
+  long effectively :-(
+* But on the second run. on one file:
+  `time git commit --message="My message"`
+  => 
+  ```
+  real    0m2.299s
+  user    0m2.171s
+  sys     0m0.254s
+  ```
+  Ah! this is OK :-)
+
+  ![Commit logs](https://user-images.githubusercontent.com/353872/227014810-1de7e2ed-1e65-4303-8f3b-93f73d353a56.png)
 * https://pre-commit.ci:
   
 * Ignore on pre-commit.ci
@@ -18,6 +34,7 @@
     skip:
       - hook-id
   ```
+  ![Result](https://user-images.githubusercontent.com/353872/227014784-4becd51a-c1d7-4827-b8fb-d320ef26e0c4.png)
 * Ignore one hook locally
   `SKIP=prettier git commit --message="My message"`
 * Ignore hook on current commit
