@@ -38,6 +38,7 @@
 Advantage:
 * Simple to put in place
 * Fail fast
+
 Disadvantage:
 * Careful on pre-commit fail
 * Very unpleasant developers
