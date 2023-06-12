@@ -27,6 +27,7 @@
 
   ![Commit logs](https://user-images.githubusercontent.com/353872/227014810-1de7e2ed-1e65-4303-8f3b-93f73d353a56.png)
 * https://pre-commit.ci:
+  ![Result](https://user-images.githubusercontent.com/353872/227014784-4becd51a-c1d7-4827-b8fb-d320ef26e0c4.png)
   
 * Ignore on pre-commit.ci
   ```yaml
@@ -34,7 +35,6 @@
     skip:
       - hook-id
   ```
-  ![Result](https://user-images.githubusercontent.com/353872/227014784-4becd51a-c1d7-4827-b8fb-d320ef26e0c4.png)
 * Ignore one hook locally
   `SKIP=prettier git commit --message="My message"`
 * Ignore hook on current commit
