@@ -38,7 +38,7 @@
 * Ignore one hook locally
   `SKIP=prettier git commit --message="My message"`
 * Ignore hook on current commit
-  `git commit [-n|--no-verify] --message="My message"
+  `git commit [-n|--no-verify] --message="My message"`
 * Run on all the files
   `pre-commit run --all-files`
 * Run on one file
