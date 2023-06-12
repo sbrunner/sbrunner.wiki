@@ -44,7 +44,7 @@
 * Run on one file
   `pre-commit run --files=my-file`
 * Run one hook
-  `pre-commit run hook-id
+  `pre-commit run hook-id`
 * Carefully on failure => no changes
   ```bash
   git commit --message="My message" # pre-commit error
