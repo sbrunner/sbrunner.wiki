@@ -1,5 +1,12 @@
-The client project contains only the project files (QGIS project, configuration, theme icones, eventually some CSS)
-He didn't contains GitHuv Workflow, Docker file, any file related to a specific version of GeoMapFish.
+Better introduction
+
+https://github.com/organizations/camptocamp/settings/apps/geo-saas-int/permissions
+
+https://github.com/camptocamp/demo_geomapfish/tree/saas
+
+
+The client project contains only the project files (QGIS project, configuration, theme icons, eventually some CSS)
+He didn't contain GitHub Workflow, Docker file, any file related to a specific version of GeoMapFish.
 
 The project should only be in the GitHub application.
 
