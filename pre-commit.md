@@ -1,6 +1,7 @@
+## First run
 * Configuration
   https://github.com/camptocamp/c2cgeoportal/blob/master/.pre-commit-config.yaml
-  Oups 29 checks this will be long
+
 * Install:
   ```bash
   pip install pre-commit
@@ -14,8 +15,9 @@
   user    8m17.897s
   sys     0m27.873s
   ```
-  long effectively :-(
-* But on the second run. on one file:
+  long, but don't worry, it's only on the first run
+
+* I do a second run after modifying one file:
   `time git commit --message="My message"`
   => 
   ```
@@ -23,18 +25,12 @@
   user    0m2.171s
   sys     0m0.254s
   ```
-  Ah! this is OK :-)
+  Ah! This is OK :-)
 
   ![Commit logs](https://user-images.githubusercontent.com/353872/227014810-1de7e2ed-1e65-4303-8f3b-93f73d353a56.png)
-* https://pre-commit.ci:
-  ![Result](https://user-images.githubusercontent.com/353872/227014784-4becd51a-c1d7-4827-b8fb-d320ef26e0c4.png)
   
-* Ignore on pre-commit.ci
-  ```yaml
-  ci:
-    skip:
-      - hook-id
-  ```
+## Ignore options
+
 * Ignore one hook locally
   `SKIP=prettier git commit --message="My message"`
 * Ignore hook on current commit
@@ -45,6 +41,9 @@
   `pre-commit run --files=my-file`
 * Run one hook
   `pre-commit run hook-id`
+
+## Workflow change
+
 * Carefully on failure => no changes
   ```bash
   git commit --message="My message" # pre-commit error
@@ -52,13 +51,50 @@
   git commit --amend # modify the wrong commit
   ```
 
+## Advantage / Disadvantage
+
 Advantage:
 * Simple to put in place
 * Fail fast
-* Support hooks written in Python, JavaScript and many other languages (but not Java)
-* Repo isolation (create one venv per repo and version)
+* Support hooks written in Python, JavaScript and many other languages (but not directly in Java)
+* Checks isolation (create one venv per repo and version)
 
 Disadvantage:
-* Careful on pre-commit fail
-* Very unpleasant developers
-   
+* Workflow change is disturbing at the beginning
+
+## Copyright
+
+I created a hook to update the copyright
+
+```
+  - repo: https://github.com/sbrunner/hooks
+    rev: 0.7.0
+    hooks:
+      - id: copyright
+```
+
+Notes that he is incompatible with pre-commit.ci because pre-commit.ci don't get access to the `.git` folder.
+
+## Pre-commit.ci
+
+- Do the checks on the pull request
+- Add a commit with the auto-fix
+- Create pull request with dependency updates
+
+![Result](https://user-images.githubusercontent.com/353872/227014784-4becd51a-c1d7-4827-b8fb-d320ef26e0c4.png)
+
+### Limitation
+
+* No access to the `.git` folder
+* Support only Python and JavaScript hooks
+* The dependency update proposes updates on alpha version
+* The dependency update is not disable
+
+### Config
+
+* Ignore on pre-commit.ci
+  ```yaml
+  ci:
+    skip:
+      - hook-id
+  ```
