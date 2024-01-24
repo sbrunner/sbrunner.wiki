@@ -73,7 +73,9 @@ I created a hook to update the copyright
       - id: copyright
 ```
 
-Notes that he is incompatible with pre-commit.ci because pre-commit.ci don't get access to the `.git` folder.
+On repository that requires copyright on all the files, it saves much time to update them.
+
+Note: that he is incompatible with pre-commit.ci because pre-commit.ci doesn't get access to the `.git` folder.
 
 ## Pre-commit.ci
 
