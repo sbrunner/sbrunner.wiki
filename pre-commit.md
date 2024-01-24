@@ -54,10 +54,10 @@
 ## Advantage / Disadvantage
 
 Advantage:
+* Checks isolation (uses venv)
 * Simple to put in place
 * Fail fast
 * Support hooks written in Python, JavaScript and many other languages (but not directly in Java)
-* Checks isolation (create one venv per repo and version)
 
 Disadvantage:
 * Workflow change is disturbing at the beginning
