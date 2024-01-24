@@ -77,6 +77,12 @@ On repository that requires copyright on all the files, it saves much time to up
 
 Note: that he is incompatible with pre-commit.ci because pre-commit.ci doesn't get access to the `.git` folder.
 
+## Conclusion
+
+* Nice for checks without dependencies related to the project
+* Nice for checks with auto-fix
+* Should run fast
+
 ## Pre-commit.ci
 
 - Do the checks on the pull request
