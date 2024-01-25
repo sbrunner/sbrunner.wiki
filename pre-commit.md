@@ -1,7 +1,12 @@
+## Introduction
+
+* Git Hook: https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks
+* Python project: https://pre-commit.com/
+
 ## First run
+
 * Configuration
   https://github.com/camptocamp/c2cgeoportal/blob/master/.pre-commit-config.yaml
-
 * Install:
   ```bash
   pip install pre-commit
