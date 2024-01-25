@@ -60,8 +60,9 @@
 
 Advantage:
 * Checks isolation (uses venv)
-* Simple to put in place
+* Good support of auto-fix (fixer, formatter, generator)
 * Fail fast
+* Simple to put in place
 * Support hooks written in Python, JavaScript and many other languages (but not directly in Java)
 
 Disadvantage:
