@@ -10,7 +10,7 @@
 * Install:
   ```bash
   pip install pre-commit
-  pre-commit install --allow-missing-config # --allow-missing-config is to make the older branches working
+  pre-commit install [--allow-missing-config] # --allow-missing-config is to make the older branches working
   ```
 * Time on first run
   `time git commit --message="My message"`
