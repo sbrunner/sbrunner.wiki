@@ -34,7 +34,7 @@
 
   ![Commit logs](https://user-images.githubusercontent.com/353872/227014810-1de7e2ed-1e65-4303-8f3b-93f73d353a56.png)
   
-## Ignore options
+## Run options
 
 * Ignore one hook locally
   `SKIP=prettier git commit --message="My message"`
