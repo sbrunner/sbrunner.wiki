@@ -88,6 +88,7 @@ Note: that he is incompatible with pre-commit.ci because pre-commit.ci doesn't g
 * Nice for checks without dependencies related to the project
 * Nice for checks with auto-fix
 * Should run fast
+* Replaces `c2cciutils-checks`
 
 ## Pre-commit.ci
 
