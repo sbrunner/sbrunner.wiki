@@ -12,7 +12,7 @@ Inconvénients:
 
 Projet en cours.
 
-pyramid OGC API
+Pyramid OGC API
 ===============
 
 Avance lentement
