@@ -17,6 +17,15 @@ Inconvénients:
 
 Projet en cours.
 
+Will be bases on 3 services:
+- A web server, to serve a few pages and fill a queue, does almost nothing.
+- A queue processor, do allmost everything.
+- A command that can be trigger by a cron, used to add special event in the job to do periodic task.
+
+Architecture based on modules.
+
+One instance can mange multiple GitHub applications.
+
 Pyramid OGC API
 ===============
 
