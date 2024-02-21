@@ -26,9 +26,10 @@ Reste à faire
 - Features API avec exemple [#8](https://github.com/camptocamp/pyramid-ogcapi/issues/8), [#11](https://github.com/camptocamp/pyramid-ogcapi/issues/11)
 - Integrate OpenLayers [#4](https://github.com/camptocamp/pyramid-ogcapi/issues/4) e.g. [here](http://localhost:9123/ogcapi/collections): 
 - Paging [#3](https://github.com/camptocamp/pyramid-ogcapi/issues/3), requires [#8](https://github.com/camptocamp/pyramid-ogcapi/issues/8)
+- Fix the links...
 
 Question toujours ouverte:
 - Comment générer le fichier de spécification OpenAPI.
 - Comment fonctionne, comment géré les [conformances](http://localhost:9123/ogcapi/conformance).
 
-[Service doc](http://localhost:9123/ogcapi/docs/)
+[Swager UI](http://localhost:9123/ogcapi/docs/)
