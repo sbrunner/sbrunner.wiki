@@ -30,3 +30,5 @@ Reste à faire
 Question toujours ouverte:
 - Comment générer le fichier de spécification OpenAPI.
 - Comment fonctionne, comment géré les [conformances](http://localhost:9123/ogcapi/conformance).
+
+[Service doc](http://localhost:9123/ogcapi/docs/)
