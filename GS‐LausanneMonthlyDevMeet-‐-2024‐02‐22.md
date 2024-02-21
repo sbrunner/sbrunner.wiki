@@ -24,7 +24,7 @@ Avance lentement
 
 Reste à faire
 - Features API avec exemple [#8](https://github.com/camptocamp/pyramid-ogcapi/issues/8), [#11](https://github.com/camptocamp/pyramid-ogcapi/issues/11)
-- Integrate OpenLayers [#4](https://github.com/camptocamp/pyramid-ogcapi/issues/4), requires [#8](https://github.com/camptocamp/pyramid-ogcapi/issues/8)?
+- Integrate OpenLayers [#4](https://github.com/camptocamp/pyramid-ogcapi/issues/4) e.g. [here](http://localhost:9123/ogcapi/collections): 
 - Paging [#3](https://github.com/camptocamp/pyramid-ogcapi/issues/3), requires [#8](https://github.com/camptocamp/pyramid-ogcapi/issues/8)
 
 Question toujours ouverte:
