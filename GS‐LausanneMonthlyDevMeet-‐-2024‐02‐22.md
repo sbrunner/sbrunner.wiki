@@ -18,6 +18,6 @@ Pyramid OGC API
 Avance lentement
 
 Reste à faire
-- Features API avec exemple camptocamp/pyramid-ogcapi#8, camptocamp/pyramid-ogcapi#11
-- Integrate OpenLayers camptocamp/pyramid-ogcapi#4, requires camptocamp/pyramid-ogcapi#8?
-- Paging camptocamp/pyramid-ogcapi#3, requires camptocamp/pyramid-ogcapi#8
+- Features API avec exemple [#8](https://github.com/camptocamp/pyramid-ogcapi/issues/8), [#11](https://github.com/camptocamp/pyramid-ogcapi/issues/11)
+- Integrate OpenLayers [#4](https://github.com/camptocamp/pyramid-ogcapi/issues/4), requires [#8](https://github.com/camptocamp/pyramid-ogcapi/issues/8)?
+- Paging [#3](https://github.com/camptocamp/pyramid-ogcapi/issues/3), requires [#8](https://github.com/camptocamp/pyramid-ogcapi/issues/8)
