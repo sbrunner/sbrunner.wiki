@@ -2,10 +2,15 @@ GHCI
 ====
 
 Avantages:
-- ne plus à avoir à maintenir une quiriel de workflow.
-- ne plus avoir de secret dans les CI.
-l'utilisateur de bot ne servirait plus qu'à permettre à Kubernetes de télécharger les images privées.
+- Ne plus à avoir à maintenir une quiriel de workflow.
+- Ne plus avoir de secret dans les CI.
 - Probablement plus résistant aux bans abusifs.
+
+L'utilisateur de bot ne servirait plus qu'à:
+- Permettre à Kubernetes de télécharger les images privées.
+- Permettre l'initialisation de gopass CI (bien que cela avec une application, mais cela nécessiterait de mettre les secrets de l'application utilisée dans les workflow)
+
+Dans Gopass CI, il n'y aurait plus de secrets relatifs à GitHub.
 
 Inconvénients:
 - Il faut le faire :-)
