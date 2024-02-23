@@ -10,6 +10,18 @@ L'utilisateur de bot ne servirait plus qu'à:
 - Permettre à Kubernetes de télécharger les images privées.
 - Permettre l'initialisation de gopass CI (bien que cela avec une application, mais cela nécessiterait de mettre les secrets de l'application utilisée dans les workflow)
 
+L'upload des images Docker sur ghci doit être possible avec le token par defaut de gitzub avec
+```yaml
+permissions:
+  package: write
+```
+La création les release helm doit être tester avec:
+```yaml
+permissions:
+  content: write
+  release: write
+```
+
 Dans Gopass CI, il n'y aurait plus de secrets relatifs à GitHub.
 
 Inconvénients:
