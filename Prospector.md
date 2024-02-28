@@ -1,3 +1,4 @@
+# Prospector
 ## Introduction
 
 Prospector is a tool to analyze Python code by aggregating the result of other tools, like:
