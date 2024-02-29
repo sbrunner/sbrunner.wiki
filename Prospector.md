@@ -6,6 +6,7 @@ Prospector is a tool to analyze Python code by aggregating the result of other t
 * mypy
 * Bandit
 * pycodestyle
+* ...
 
 [next](#Duplicated)
 
