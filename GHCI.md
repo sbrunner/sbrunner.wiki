@@ -13,7 +13,7 @@ For memory, one main goal is to use fewer secrets in the CI
 - Clean old workflow (planning)
 - Delete Pull request/branch Docker image on close/deletion (planning)
 - Backport (planning)
-- Dashboard for project back reference (planning)
+- Dashboard for project back reference, will use the information from Renovate, I need the information by minor version (GitHub didn't offer that) (planning)
 - Dashboard for all project CI status (planning)
 - Pre-commit (idea)
 
@@ -70,4 +70,5 @@ The other extensions possibilities are:
 
 ## Linked point
 
-Use OpenID connect from Pypi
+- Use OpenID connect from pypi
+- Publish the Docker images on GHCR using the standard GitHub token
