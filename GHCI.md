@@ -13,6 +13,8 @@ For memory, one main goal is to use fewer secrets in the CI
 - Clean old workflow (planning)
 - Delete Pull request/branch Docker image on close/deletion (planning)
 - Backport (planning)
+- Dashboard for project back reference (planning)
+- Dashboard for all project CI status (planning)
 - Pre-commit (idea)
 
 ## Project structure 
@@ -22,6 +24,10 @@ For memory, one main goal is to use fewer secrets in the CI
 - On job use to trigger (daily) cron job
 - One database
 - Currently no Redis
+
+## Module definition
+
+https://github.com/camptocamp/github-app-geo-project/blob/master/github_app_geo_project/module/__init__.py#L285
 
 ## Project installation
 
@@ -54,6 +60,13 @@ The other extensions possibilities are:
 
 - Write your own module
 - Create a specific/project GitHub application
+- Separate the project in some (or less) parts: 
+  - one core (-> pypi)
+  - one for each module (-> pypi)
+  - one for the application, no Python will create the Docker image (-> Docker registry)
+- Create other application instance
+- Create other Docker image
+- ...?
 
 ## Linked point
 
