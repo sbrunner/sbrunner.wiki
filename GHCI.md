@@ -46,7 +46,7 @@ I plan to create a new GitHub application (geo-ghci) on a new production infrast
 - [Transversal dashboard](https://geoservices-int.camptocamp.com/github/dashboard/audit)
 - [Web hook](https://geoservices-int.camptocamp.com/github/webhook/geo-ghci-test)
 - [Welcome](https://geoservices-int.camptocamp.com/github/welcome)
-- [Output](https://geoservices-int.camptocamp.com/github/output/1) (not already used, will be removed if not needed...)
+- [Output](https://geoservices-int.camptocamp.com/github/output/1) (not already used, will be removed if not needed..., or transformed into redirect to the logs page)?
 
 ## How to use it
 
