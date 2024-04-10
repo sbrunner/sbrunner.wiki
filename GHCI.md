@@ -21,7 +21,7 @@ For memory, one main goal is to use fewer secrets in the CI
 - Dashboard for all project CI status (planning)
 - Pre-commit (idea)
 
-[next](#Project structure)
+[next](#Project-structure)
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -33,7 +33,7 @@ For memory, one main goal is to use fewer secrets in the CI
 - One database
 - Currently no Redis
 
-[next](#Module definition)
+[next](#Module-definition)
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -41,7 +41,7 @@ For memory, one main goal is to use fewer secrets in the CI
 
 https://github.com/camptocamp/github-app-geo-project/blob/master/github_app_geo_project/module/__init__.py#L285
 
-[next](#Project installation)
+[next](#Project-installation)
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -68,7 +68,7 @@ I plan to create a new GitHub application (geo-ghci) on a new production infrast
 - [Welcome](https://geoservices-int.camptocamp.com/github/welcome)
 - [Output](https://geoservices-int.camptocamp.com/github/output/1) (not already used, will be removed if not needed..., or transformed into a redirect to the logs page)?
 
-[next](#How to use it)
+[next](#How-to-use-it)
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -92,7 +92,7 @@ The other extensions possibilities are:
 - Create other Docker image
 - ...?
 
-[next](#Linked point)
+[next](#Linked-point)
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
