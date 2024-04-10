@@ -2,6 +2,10 @@
 
 For memory, one main goal is to use fewer secrets in the CI
 
+[next](#Status)
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
 ## Status
 
 - Auto review -> not possible to make the application as a reviewer -> Should be done by a workflow...
@@ -17,6 +21,10 @@ For memory, one main goal is to use fewer secrets in the CI
 - Dashboard for all project CI status (planning)
 - Pre-commit (idea)
 
+[next](#Project structure)
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
 ## Project structure 
 
 - One visible pod with the application (nearly just fill a queue, and provide application observability)
@@ -25,9 +33,17 @@ For memory, one main goal is to use fewer secrets in the CI
 - One database
 - Currently no Redis
 
+[next](#Module definition)
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
 ## Module definition
 
 https://github.com/camptocamp/github-app-geo-project/blob/master/github_app_geo_project/module/__init__.py#L285
+
+[next](#Project installation)
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ## Project installation
 
@@ -38,6 +54,10 @@ Those two applications use the same infrastructure.
 
 I plan to create a new GitHub application (geo-ghci) on a new production infrastructure.
 
+[next](#Endpoints)
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
 ## Endpoints
 
 - [Main page](https://geoservices-int.camptocamp.com/github)
@@ -46,7 +66,11 @@ I plan to create a new GitHub application (geo-ghci) on a new production infrast
 - [Transversal dashboard](https://geoservices-int.camptocamp.com/github/dashboard/audit)
 - [Web hook](https://geoservices-int.camptocamp.com/github/webhook/geo-ghci-test)
 - [Welcome](https://geoservices-int.camptocamp.com/github/welcome)
-- [Output](https://geoservices-int.camptocamp.com/github/output/1) (not already used, will be removed if not needed..., or transformed into redirect to the logs page)?
+- [Output](https://geoservices-int.camptocamp.com/github/output/1) (not already used, will be removed if not needed..., or transformed into a redirect to the logs page)?
+
+[next](#How to use it)
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ## How to use it
 
@@ -67,6 +91,10 @@ The other extensions possibilities are:
 - Create other application instance
 - Create other Docker image
 - ...?
+
+[next](#Linked point)
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ## Linked point
 
