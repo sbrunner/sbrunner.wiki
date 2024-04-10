@@ -1,0 +1,60 @@
+## Presentation status (2024-04-16)
+
+For memory, one main goal is to use fewer secrets in the CI
+
+## Status
+
+- Auto review -> not possible to make the application as a reviewer -> Should be done by a workflow...
+- Activate [auto-merge](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Auto-review-merge-close) of a pull request (Done)
+- Apply [patch](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Patch) from an artifact, useful to be used with auto fixer (Done)
+- Create [changelog](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Changelog) in the release content, with update (Done)
+- [Audit](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Audit) (Soon)
+- Pull request check and all links (next one)
+- Clean old workflow (planning)
+- Delete Pull request/branch Docker image on close/deletion (planning)
+- Backport (planning)
+- Pre-commit (idea)
+
+## Project structure 
+
+- One visible pod with the application (nearly just fill a queue, and provide application observability)
+- One worker (do all the job)
+- On job use to trigger (daily) cron job
+- One database
+- Currently no Redis
+
+## Project installation
+
+Currently, there tow GitHub application:
+- https://github.com/apps/geo-ghci-int
+- https://github.com/apps/geo-ghci-test (just to test new modules)
+Those two applications use the same infrastructure.
+
+I plan to create a new GitHub application (geo-ghci) on a new production infrastructure.
+
+## Endpoints
+
+- [Main page](https://geoservices-int.camptocamp.com/github)
+- [Project page](https://geoservices-int.camptocamp.com/github/project/sbrunner/jsonschema2md) with logs
+- [Application JSON schema](https://geoservices-int.camptocamp.com/github/schema.json) 
+- [Transversal dashboard](https://geoservices-int.camptocamp.com/github/dashboard/audit)
+- [Web hook](https://geoservices-int.camptocamp.com/github/webhook/geo-ghci-test)
+- [Welcome](https://geoservices-int.camptocamp.com/github/welcome)
+- [Output](https://geoservices-int.camptocamp.com/github/output/1) (not already used, will be removed if not needed...)
+
+## How to use it
+
+If This just looks OK to you, subscribe to the production application (Ask for it)
+
+Write your configuration file
+
+If you have many projects that should have the same configuration, write a new profile (in ArgoCD repository)
+
+The other extensions possibilities are:
+
+- Write your own module
+- Create a specific/project GitHub application
+
+## Linked point
+
+Use OpenID connect from Pypi
