@@ -100,3 +100,5 @@ The other extensions possibilities are:
 
 - Use OpenID connect from pypi
 - Publish the Docker images on GHCR using the standard GitHub token
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
