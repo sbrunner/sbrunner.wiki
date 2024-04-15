@@ -8,7 +8,7 @@ For memory, one main goal is to use fewer secrets in the CI
 
 ## Status
 
-- Auto review -> not possible to make the application as a reviewer -> Should be done by a workflow...
+- Auto review -> not possible to make the application as a reviewer -> Should be done by a workflow!
 - Activate [auto-merge](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Auto-review-merge-close) of a pull request (Done)
 - Apply [patch](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Patch) from an artifact, useful to be used with auto fixer (Done)
 - Create [changelog](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Changelog) in the release content, with update (Done)
@@ -66,7 +66,7 @@ I plan to create a new GitHub application (geo-ghci) on a new production infrast
 - [Transversal dashboard](https://geoservices-int.camptocamp.com/github/dashboard/audit)
 - [Web hook](https://geoservices-int.camptocamp.com/github/webhook/geo-ghci-test)
 - [Welcome](https://geoservices-int.camptocamp.com/github/welcome)
-- [Output](https://geoservices-int.camptocamp.com/github/output/1) (not already used, will be removed if not needed..., or transformed into a redirect to the logs page)?
+- [Output](https://geoservices-int.camptocamp.com/github/output/1) (not already used, will be removed if not needed, or transformed into a redirect to the logs page)?
 
 [next](#How-to-use-it)
 
@@ -90,7 +90,7 @@ The other extensions possibilities are:
   - one for the application, no Python will create the Docker image (-> Docker registry)
 - Create other application instance
 - Create other Docker image
-- ...?
+- Other?
 
 [next](#Linked-point)
 
@@ -100,5 +100,15 @@ The other extensions possibilities are:
 
 - Use OpenID connect from pypi
 - Publish the Docker images on GHCR using the standard GitHub token
+
+[next](#Discussion)
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+## Discussion
+
+* Do you want to use it?
+* Is there something you need/want to make usable?
+* Other?
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
