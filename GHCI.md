@@ -21,11 +21,11 @@ For memory, one main goal is to use fewer secrets in the CI
 - Backport (planning)
 - Pre-commit (idea)
 
-[next](#Project-structure)
+[next](#Project-infrastructure)
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
-## Project structure 
+## Project infrastructure 
 
 - One visible pod with the application (nearly just fill a queue, and provide application observability)
 - One worker (do all the job)
