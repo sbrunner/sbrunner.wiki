@@ -1,6 +1,9 @@
 ## Presentation status (2024-04-16)
 
-For memory, one main goal is to use fewer secrets in the CI
+### Project goals
+* Use fewer secrets in the CI
+* Don't have a bot account (not recommended by GitHub)
+* Have fewer workflows to manage (I manage dozens of GitHub projects)
 
 [next](#Status)
 
