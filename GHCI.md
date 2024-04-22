@@ -5,6 +5,21 @@
 * Don't have a bot account (not recommended by GitHub)
 * Have fewer workflows to manage (I manage dozens of GitHub projects)
 
+[next](#Advantages)
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+## Advantages
+
+Against action
+- The application can easily handle multiple events
+- No workflow needed to be maintained (at least the used Ubuntu version)
+
+Against bot account
+- No secret in the CI that can be stolen (not easy but possible)
+- Not the right way for GitHub
+- Many rights to the bot account that we can't easily know what's for (in the application it can be the same, but I added a structure to manage that).
+
 [next](#Status)
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
