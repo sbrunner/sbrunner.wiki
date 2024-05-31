@@ -1,5 +1,6 @@
 ## Firefox apt
 https://support.mozilla.org/en-US/kb/install-firefox-linux#w_install-firefox-deb-package-for-debian-based-distributions
+As I see the `Pin-Priority` should be `1001` instead of `1000`.
 
 ## Syncthing
 https://apt.syncthing.net/
