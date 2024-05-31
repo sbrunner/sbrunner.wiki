@@ -35,7 +35,7 @@ sudo apt-get update
 sudo apt-get install tailscale python-is-python3 python3-venv python3-pip npm curl syncthing thinkfan firefox vim oathtool \
 libncurses-dev pipenv openjdk-17-jdk openjdk-21-jdk gnome-tweaks chrome-gnome-shell gir1.2-gtop-2.0 gir1.2-nm-1.0 gir1.2-clutter-1.0 gnome-system-monitor \
 lm-sensors fancontrol docker-compose-v2 docker-buildx signal-desktop chromium-browser openfortivpn qgis qgis-plugin-grass vlc \
-flatpak gnome-software-plugin-flatpak libpq-dev postgresql-client-common xsel azure-cli pwgen postgresql-client
+flatpak gnome-software-plugin-flatpak libpq-dev postgresql-client-common xsel azure-cli pwgen postgresql-client fortisslvpn
 
 python3 -m venv .venv
 
