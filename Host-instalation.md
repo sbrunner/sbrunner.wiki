@@ -1,3 +1,6 @@
+## No Snap
+https://www.baeldung.com/linux/snap-remove-disable
+
 ## Docker
 https://docs.docker.com/engine/install/ubuntu/
 
