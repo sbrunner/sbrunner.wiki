@@ -52,4 +52,4 @@ Note: He didn't provide DuoWeb, but he provide password less login.
 
 ## Final note
 
-We have man actors that interested in this feature then the specification can change a little bit.
+We have many actors that interested in this feature then the specification can change a little bit.
