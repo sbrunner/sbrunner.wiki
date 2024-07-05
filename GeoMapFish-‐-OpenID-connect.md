@@ -43,7 +43,7 @@ The most usual IAM provider provides only the Usename an the e-mails fields in t
 Therfore we needes to have a user in the database to provide the roles.
 the expiry of the use is the reponsability of the IAM.
 
-Then the Tocken is expired we should use the refresh tokin on the IAM to get a new one, by the way the `token` and the `refresh_token` will be stored in the `user.tech_data`.
+Then the Tocken is expired we should use the refresh tokin on the IAM to get a new one, by the way the `token` and the `refresh_token` will be stored in the browser cookie.
 
 The logout will only logout of GeoMapFish.
 
