@@ -49,9 +49,9 @@ The logout will only logout of GeoMapFish (not on the IAM).
 
 ## OpenID Connect reference server
 
-We will use [Zitadel](https://zitadel.com/) as a reference server to test the implementation.
+We will [Zitadel](https://zitadel.com/) as a reference server to test the implementation.
 
-This is an Open Source IAM, that provides OpenID Connect, and will be much simpler to use than [Keycloak](https://www.keycloak.org/).
+This is a lightweight Open Source IAM, that provides OpenID Connect and can act as a relay to other external IAM like LDAP.
 
 Note: He didn't provide DuoWeb, but he provides password less login.
 
