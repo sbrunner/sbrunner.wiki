@@ -35,7 +35,7 @@ The IAM will provide:
 At the first login, a user will be created in the database with the username provided by the IAM.
 
 In the admin interface, have a simplified version of the user:
-- `username` as read only.
+- `username` as read only (during the implementation it's possuble that we finally choos to use only the `email` instead of the `username`).
 - the `settings_role`.
 - the `roles`.
 
