@@ -45,7 +45,7 @@ the expiry of the use is the reponsability of the IAM.
 
 Then the Tocken is expired we should use the refresh tokin on the IAM to get a new one, by the way the `token` and the `refresh_token` will be stored in the browser cookie.
 
-The logout will only logout of GeoMapFish.
+The logout will only logout of GeoMapFish (not on the IAM).
 
 ## OpenID Connect reference server
 
