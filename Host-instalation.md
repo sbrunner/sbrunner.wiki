@@ -37,10 +37,11 @@ gsettings set org.gnome.desktop.interface enable-animations false
 https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-linux?pivots=apt
 
 ## Other
+```bash
 sudo apt-get update
 sudo apt-get install tailscale python-is-python3 python3-venv python3-pip npm curl syncthing thinkfan firefox vim oathtool \
 libncurses-dev pipenv openjdk-17-jdk openjdk-21-jdk gnome-tweaks chrome-gnome-shell gir1.2-gtop-2.0 gir1.2-nm-1.0 gir1.2-clutter-1.0 gnome-system-monitor \
-lm-sensors fancontrol signal-desktop chromium-browser openfortivpn qgis qgis-plugin-grass vlc \
+lm-sensors fancontrol signal-desktop openfortivpn qgis qgis-plugin-grass vlc \
 flatpak gnome-software-plugin-flatpak libpq-dev postgresql-client-common xsel azure-cli pwgen postgresql-client network-manager-fortisslvpn-gnome
 
 python3 -m venv .venv
@@ -57,11 +58,16 @@ install-backup
 
 sudo adduser ${USER} docker
 sudo usermod -aG docker $USER
+```
 
 ## Flatpack
 https://flatpak.org/setup/Ubuntu
+```bash
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+```
 
 ## GpgFrontend
 https://www.gpgfrontend.bktus.com/overview/downloads/
+```bash
 flatpak install flathub com.bktus.gpgfrontend
+```
